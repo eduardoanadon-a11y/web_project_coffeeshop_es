@@ -1,0 +1,147 @@
+header {
+  background-image: url("../images/background_header.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-color: #fff;
+  position: relative;
+  overflow: hidden;
+  min-height: 720px;
+  max-height: 800px;
+  height: 100vh;
+}
+
+.header-image {
+  position: absolute;
+  right: 5px;
+  top: 124px;
+  width: 646px;
+  height: 568px;
+}
+
+.logo {
+  width: 105px;
+  height: 39px;
+  margin-top: 30px;
+  margin-left: 30px;
+}
+
+body {
+  min-width: 1100px;
+  max-width: 1600px;
+  font-family: "Inter", "Arial", sans-serif;
+  font-size: 16px;
+  line-height: 20px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+  list-style-type: none;
+  position: absolute;
+  top: 30px;
+  right: 26px;
+}
+
+.nav-link {
+  color: #000;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.header-title {
+  font-family: "Inter", "Arial", sans-serif;
+  font-size: 50px;
+  font-weight: 500;
+  max-width: 709px;
+  line-height: 72px;
+  margin-top: 183px;
+  margin-left: 80px;
+}
+
+.span-accent {
+  color: #ff976b;
+  font-style: italic;
+  font-family: "Noto serif", "Times New Roman", serif;
+  font-size: 50px;
+  line-height: 72px;
+  font-weight: 400;
+}
+
+.span-accent2 {
+  display: block;
+  font-size: 50px;
+  line-height: 72px;
+  letter-spacing: -1px;
+}
+
+.header-description {
+  max-width: 683px;
+  font-size: 20px;
+  line-height: 30px;
+  margin-top: 28px;
+  margin-left: 80px;
+}
+
+.header-hours {
+  color: #6f6f6f;
+  font-family: "Inter", "Arial", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 20px;
+  position: absolute;
+  left: 80px;
+  bottom: 40px;
+}
+
+.header-info {
+  color: #6f6f6f;
+  font-family: "Inter", "Arial", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 20px;
+  padding-bottom: 40px;
+  padding-left: 80px;
+  position: absolute;
+  bottom: 40px;
+  right: 80px;
+}
+
+en nav links,
+header-hours
+  y
+  header-info
+  tuve
+  que
+  agregar
+  el
+  pisition:absolute
+  ya
+  que
+  cuando
+  quería
+  poner
+  los
+  márgenes
+  no
+  se
+  posicionaban
+  donde
+  yo
+  quería.
+  tengo
+  duda
+  de
+  como
+  hacer
+  eso
+  correctamente
+  .info-text {
+  margin: 0;
+}
+
+.content {
+}
+
+.footer {
+}
