@@ -107,36 +107,7 @@ body {
   right: 80px;
 }
 
-en nav links,
-header-hours
-  y
-  header-info
-  tuve
-  que
-  agregar
-  el
-  pisition:absolute
-  ya
-  que
-  cuando
-  quería
-  poner
-  los
-  márgenes
-  no
-  se
-  posicionaban
-  donde
-  yo
-  quería.
-  tengo
-  duda
-  de
-  como
-  hacer
-  eso
-  correctamente
-  .info-text {
+.info-text {
   margin: 0;
 }
 
@@ -144,4 +115,44 @@ header-hours
 }
 
 .footer {
+}
+
+.reservation {
+  background-color: #ffd6c5;
+  background-image: url(../images/background_reservation.svg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  position: relative;
+  overflow: hidden;
+  min-height: 720px;
+  max-height: 800px;
+  height: 100vh;
+  padding-top: 100px;
+  padding-bottom: 120px;
+}
+
+.form-container {
+  text-align: center;
+}
+
+.form-container-title {
+}
+
+.form {
+}
+
+. .form__input {
+}
+
+.form__label {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+.form__button {
+}
+
+.form__checkbox {
 }
