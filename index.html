@@ -56,63 +56,95 @@
         <p class="info-text">Avenida del Éxito 200, Ciudad Triple Peaks</p>
       </div>
     </header>
-    <main class="content">
-      <div class="form-container">
+    <section class="reservation">
+      <main class="form-container">
         <h2 class="form-container__title">Reservar una mesa</h2>
-        <section class="reservation">
-          <form class="form">
-            <fieldset>
-              <label class="form__label" for="nombre">Nombre*</label>
-              <input
-                class="form__input"
-                type="text"
-                required
-                placeholder="Nombre"
-                id="nombre"
-              />
+        <form class="form">
+          <fieldset class="form__fieldset--nombre">
+            <label class="form__label" for="nombre">Nombre*</label>
+            <input
+              class="form__input"
+              type="text"
+              required
+              placeholder="Nombre"
+              id="nombre"
+            />
+          </fieldset>
 
-              <label class="form__label" for="comensales"
-                >Número de comensales*</label
-              >
-              <input
-                class="form__input"
-                type="number"
-                min="1"
-                max="8"
-                required
-                placeholder="1-8"
-                id="comensales"
-              />
+          <fieldset class="form__fieldset--comensales">
+            <label class="form__label" for="comensales"
+              >Número de comensales*</label
+            >
+            <input
+              class="form__input"
+              type="number"
+              min="1"
+              max="8"
+              required
+              placeholder="1-8"
+              id="comensales"
+            />
+          </fieldset>
 
-              <label class="form__label" for="FechaYhora">Fecha y hora*</label>
-              <input class="form__input" type="date" required id="FechaYhora" />
+          <fieldset class="form__fieldset--fechaYhora">
+            <label class="form__label" for="fechaYhora">Fecha y hora*</label>
+            <input class="form__input" type="date" required id="fechaYhora" />
+          </fieldset>
+          <fieldset class="form__fieldset--email">
+            <label class="form__label" for="email"
+              >Tu correo electrónico*</label
+            >
+            <input
+              class="form__input"
+              type="email"
+              required
+              placeholder="email@email.com"
+              id="email"
+            />
+          </fieldset>
 
-              <label class="form__label" for="correoElectrónico"
-                >Tu correo electrónico*</label
-              >
-              <input
-                class="form__input"
-                type="email"
-                required
-                placeholder="email@email.com"
-                id="correoElectrónico"
-              />
-              <button class="form__button" type="submit">
-                Reservar una mesa
-              </button>
-              <label class="form__checkbox" for="términos">
-                <input
-                  class="form__checkbox-input"
-                  type="checkbox"
-                  id="términos"
-                />
-                Acepto los términos de uso
-              </label>
-            </fieldset>
-          </form>
-        </section>
+          <button class="form__button" type="submit">Reservar una mesa</button>
+
+          <label class="form__label" for="términos"></label>
+          <div class="form__checkbox">
+            <input class="form__checkbox-input" type="checkbox" id="términos" />
+            Acepto los términos de uso
+          </div>
+        </form>
+      </main>
+    </section>
+    <footer class="footer">
+      <div class="footer__circle"></div>
+
+      <div class="footer__logo-group">
+      <img
+        class="logo-footer"
+        src="./images/logo_coffeeshop_light.svg"
+        alt="imagen del logo pie de página"
+      />
+      <p class="footer__copyright">© 2026 Eduardo Anadón
+      </p></div>
+      <div class="footer__title">
+        <h3>Redes sociales</h3>
+        <ul class="footer__social-list">
+          <li class="footer__social-item">
+            <a href="#" class="footer__social-link">
+              <img class="footer__social-icon"
+                src="./images/facebook_white.svg"
+                alt="imagen facebook"
+              />Facebook</a
+            >
+          </li class="footer__social-item">
+          <li>
+            <a href="#" class="footer__social-link"
+              ><img class="footer__social-icon"
+                src="./images/instagram_white.svg"
+                alt="imagen instagram"
+              />Instagram</a
+            >
+          </li>
+        </ul>
       </div>
-    </main>
-    <footer class="footer"></footer>
+    </footer>
   </body>
 </html>
