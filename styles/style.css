@@ -9,7 +9,7 @@ body {
 .header {
   background-image: url("../images/background_header.svg");
   background-repeat: no-repeat;
-  background-position: center;
+  background-position: center top;
   background-size: cover;
   background-color: #fff;
   position: relative;
