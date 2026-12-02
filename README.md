@@ -14,4 +14,4 @@ Se podría hacer una sección para poder comprar en línea, agregando las cosas 
 
 ## ENLACE PÚBLICO
 
-\n\nmarkdown\n[Ver proyecto desplegado](https://eduardoanadon-a11y.github.io/web_project_coffeeshop_es/)\n\n\n
+[Ver proyecto desplegado](https://eduardoanadon-a11y.github.io/web_project_coffeeshop_es/)
