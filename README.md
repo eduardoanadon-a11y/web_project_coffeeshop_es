@@ -11,3 +11,7 @@ El proyecto fue desarrolado con HTML y CSS siguiendo la metodología BEM, se apl
 
 Se podría incluir el menú en esta página web, para poder ver precios y alimentos y bebidas
 Se podría hacer una sección para poder comprar en línea, agregando las cosas al carrito y proceder al pago
+
+## ENLACE PÚBLICO
+
+\n\nmarkdown\n[Ver proyecto desplegado](https://eduardoanadon-a11y.github.io/web_project_coffeeshop_es/)\n\n\n
